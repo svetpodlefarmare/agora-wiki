@@ -5,6 +5,8 @@
 Díky znalosti z předchozí kapitoly o vektoru síly, je jasné že pokud posuneme sílu mimo její nositelku (řekněme například bod A), objeví se silvoá dvojice, jejíž moment je dán součinem síly a vzdáleností posunu "d". toto nazýváme momentem síly k bodu (A). 
 Pokud takto přesuneme všechny síly do jednoho bodu, lze je tak složit do jediné výslednice, která je daná $\vec{F_v} = \sum \vec{F}$, kde $\sum \vec{F}$ je vektorový součet  osamělých sil. 
 
+![Moment síly k bodu](img/moment_sily_k_bodu.svg)
+
 Stejně tak původní silové dvojice a nové silové dvojice vzniklé přesunutím osamělých sil lze obdobně sečíst do jediné výslednice $\vec{M_v} = \sum \vec{M}$ kde $\sum \vec{M}$ je vektorový součet momentů původních a nových silových dvojic. (V rovině se tak jedná pouze 
 o součet kladných a záporných momentů, odpovídajících po/proti směru hodinových ručiček.)
 
@@ -37,3 +39,15 @@ b) Průměty momentů osamělých sil k příslušným osám x,y,z včetně smys
 Síla má nulý moment k dané ose, pokud touto osou prochází její nositelkou. 
 
 Z rovnic rovnováhy lze tak zjisti až šest neznámých parametrů. V rovinně spočítáme parametry 3 (z rovnic x, y a Mz).
+
+### Příklad: Výpočet momentu síly k bodu
+
+Dáno: Velikost síly F v rovině xy, její sklon $\beta$ od vodorovného směru a vzdálenosti b, c určitého bodu na nositelce od počátku 0 zvoleného souřadnicového systému viz obrázek níže. 
+
+Určit: moment síly $\vec{F}$ k bodu 0. 
+
+![Výpočet momentu síly k bodu](img/vypocet_momentu_sily_k_bodu.svg)
+
+Řešení: $$M_0 = F \cdot d = F(c\cdot \sin \beta + b \cos \beta) = F\cdot \sin \beta \cdot c + F \cdot \cos \beta \cdot b = F_y \cdot y + F_x \cdot b $$
+
+
