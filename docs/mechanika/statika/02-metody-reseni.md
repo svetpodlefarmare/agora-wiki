@@ -21,15 +21,15 @@ V obou případech však nepracujeme přímo s vektory silových účinků, ale 
 
 V početním řešení promítneme vektory $\vec{F}$ a $\vec{M}$ promítneme do zvolených souřadnicových os. Platí tak:
 
-$$ \sum F_x = 0 $$,
+$$ \sum F_x = 0 $$
 
-$$ \sum F_y = 0 $$,
+$$ \sum F_y = 0 $$
 
-$$ \sum F_z = 0 $$,
+$$ \sum F_z = 0 $$
 
-$$ \sum M_x = 0 $$,
+$$ \sum M_x = 0 $$
 
-$$ \sum M_y = 0 $$,
+$$ \sum M_y = 0 $$
 
 $$ \sum M_z = 0 $$
 
