@@ -64,6 +64,8 @@ Všechny silové účinky působící v rovině na hmotný útvar mají být v r
 ![Soustava silových účinků v rovině](img/soustava_priklad_1.svg)
 
 Řešení: $$R_B \cos \beta - R_A \cos \gamma - R_C \sin \delta = 0$$
+
 $$R_B \sin \beta - R_A \sin \gamma + R_C \cos \delta - F = 0$$
+
 $$M + F\cdot b + R_A \cdot \sin \gamma \cdot L - R_A \cdot \cos \gamma \cdot h  - R_C \cdot \cos \delta \cdot L = 0 $$.
 
