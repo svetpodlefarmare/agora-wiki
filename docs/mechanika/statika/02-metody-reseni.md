@@ -55,4 +55,15 @@ Určit: moment síly $\vec{F}$ k bodu 0.
 
 Řešení: $$M_0 = F \cdot d = F(c\cdot \sin \beta + b \cos \beta) = F\cdot \sin \beta \cdot c + F \cdot \cos \beta \cdot b = F_y \cdot y + F_x \cdot b $$
 
+### Příklad: Sestavení podmínek rovnováhy v rovině
+
+Dáno: $\vec{F}$, $\vec{M}$, L, h,b,$\beta$,$\gamma$,$\delta$
+
+Všechny silové účinky působící v rovině na hmotný útvar mají být v rovnováze. Sestavte rovnice ze kterých by bylo možné získat velikosti sil $\vec{R_A}$, $\vec{R_B}$ a $\vec{R_C}$.
+
+![Soustava silových účinků v rovině](img/soustava_priklad_1.svg)
+
+Řešení: $$R_B \cos \beta - R_A \cos \gamma - R_C \sin \delta = 0$$
+$$R_B \sin \beta - R_A \sin \gamma + R_C \cos \delta - F = 0$$
+$$M + F\cdot b + R_A \cdot \sin \gamma \cdot L - R_A \cdot \cos \gamma \cdot h  - R_C \cdot \cos \delta \cdot L = 0 $$.
 
