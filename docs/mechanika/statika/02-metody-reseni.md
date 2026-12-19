@@ -71,3 +71,25 @@ $$R_B \sin \beta - R_A \sin \gamma + R_C \cos \delta - F = 0$$
 
 $$M + F\cdot b + R_A \cdot \sin \gamma \cdot L - R_A \cdot \cos \gamma \cdot h  - R_C \cdot \cos \delta \cdot L = 0 $$
 
+
+
+## Grafické řešení
+
+Toto řešení nebývá tak moc přesné, za to ale názornější. Zde bude ukázano pouze v rovinných úlohách. Řešení se provádí podle stejných postupů:
+
+a) Nahrazení všech známých silových účinků působících na vybraný hmotný útvar. Získá se tím ekvivalentní silový účinek. Může se jednat buď o silovou dvojici nebo osamělou sílu.
+
+b) Graficky se zajsití splnění podmínek rovnováhy. Do rovnováhy se uvádí už pouze výsledný silový účinek $\vec{F}$ nebo moment $\vec{M}$, který nahrazuje silové účinky a neznámé silové účinky od ostatních okolních těles. 
+
+### Nahrazení silových účinků
+
+#### Nahrazení dvou různoběžncý sil
+
+Při skládání dvou sil využíváme zákon rovnoběžníku z fyziky. Kreslíme však pouze jeho polovinu. Výslednice pak prochází průsečíkem nositelek. 
+
+![Nahrazení dvou různoběžných sil](img/slozeni_dvou_ruznobeznych_sil.svg)
+
+
+
+
+
