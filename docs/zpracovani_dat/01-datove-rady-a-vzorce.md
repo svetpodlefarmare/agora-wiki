@@ -62,8 +62,27 @@ Sloupec s názvem "Měsíc" doplňte lineární řadou od ledna. Do sloupce "$2 
 
 Hodnoty následně zobrazte ve sloupcovém grafu v závislosti na měsíci.
 
+## 4. Zadaní
+
+Použijeme absolutní adresaci pro změnu hodnot v celé tabulce. Představme si obchod ve kterém prodáváme položky ze zahraničí s cenami například v EUR. Zaroveň ale zákazníkům píšeme ceny v Kč podle aktuálního kurzu. Kurz se ale každý den mění a proto je potřeba vhodný nástroj aby Excel všechny tyto částky přepočítal hned po zadání aktuálního kurzu. 
 
 
+
+|Položka č.|Cena v EUR|Cena v KČ|
+|:---:|:---:|:---:|
+|1|351,5||
+|2|65,5||
+|3|87,3||
+|4|875||
+|5|625||
+|6|2540||
+|7|12||
+|8|153||
+|9|155||
+|10|150||
+|11|1250||
+
+Vytvořte tedy mimo tabulku buňku kam po kliknutí bude moci uživatel zadat aktuální kurz Kč na EUR. Následně pomocí této buňky dopočítejte ceny v korunách pro všechny položky. Zkuste hodnotu kurzu měnit. 
 
 
 
